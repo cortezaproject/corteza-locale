@@ -33,7 +33,6 @@ settings:
   title: Paramètres
   profiler:
     label: Profileur
-    enabled: Activé
 editor:
   title: Éditer route
   new: Nouvelle route
