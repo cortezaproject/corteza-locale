@@ -28,8 +28,6 @@ list:
       deleted: Gelöscht
 settings:
   title: Einstellungen
-  profiler:
-    enabled: Aktiviert
 editor:
   new: New
   permissions: Berechtigungen
