@@ -1,0 +1,3 @@
+errors:
+  invalidEmail: Invalid email! {{resource}}
+  invalidID: neveljaven ID

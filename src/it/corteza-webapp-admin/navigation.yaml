@@ -1,0 +1,5 @@
+compose:
+  items:
+    automation: Automazione
+automation:
+  group: Automazione

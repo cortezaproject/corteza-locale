@@ -1,0 +1,10 @@
+editor:
+  mfa:
+    TOTP:
+      remove:
+        label: Weghalen
+  password:
+    new: Nieuw wachtwoord
+    title: Wachtwoord
+  roles:
+    remove: Weghalen

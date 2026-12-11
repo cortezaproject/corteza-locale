@@ -20,8 +20,6 @@ list:
       deleted: Удалить
 settings:
   title: Настройки
-  profiler:
-    enabled: Включено
 editor:
   permissions: Разрешения
   info:

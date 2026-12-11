@@ -36,8 +36,6 @@ settings:
   title: Nastavení
   profiler:
     label: Profilování
-    enabled: Povoleno
-    global: Povolené globálně
   proxy:
     label: Proxy
     follow: Následovat přesměrování

@@ -28,8 +28,6 @@ list:
       deleted: محذوف
 settings:
   title: الاعدادات
-  profiler:
-    enabled: مفعل
 editor:
   title: تحرير الطريق
   permissions: الصلاحيات

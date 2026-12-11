@@ -36,8 +36,6 @@ settings:
   title: Configurações
   profiler:
     label: Perfilador
-    enabled: Habilitado
-    global: Habilitado globalmente
   proxy:
     label: Proxy
     follow: Seguir redirecionamentos

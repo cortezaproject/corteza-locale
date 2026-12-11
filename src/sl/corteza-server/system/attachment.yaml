@@ -1,0 +1,3 @@
+errors:
+  failedToProcessImage: napaka pri procesiranju datoteke
+  invalidID: neveljaven ID

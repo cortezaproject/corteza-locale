@@ -1,0 +1,6 @@
+general:
+  label:
+    permissions: 權限
+  placeholder:
+    handle: 特定識別碼（a 至 z、0 至 9、底線、破折號）
+    invalid-handle-characters: 長度必須至少為 2 個字元。只能包含字母、數字、底線和點。必須以字母或數字結尾
