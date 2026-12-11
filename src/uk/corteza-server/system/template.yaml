@@ -1,0 +1,3 @@
+errors:
+  invalidHandle: не валідний дескриптор
+  invalidID: не валідний ID
