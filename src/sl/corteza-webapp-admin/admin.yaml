@@ -1,0 +1,8 @@
+automation:
+  list:
+    column:
+      label:
+        async: Async.
+general:
+  pagination:
+    prev: Prev
